@@ -22,6 +22,7 @@ New-Item -ItemType Directory -Force -Path (Join-Path $stage "BepInEx\patchers") 
 New-Item -ItemType Directory -Force -Path (Join-Path $stage "BepInEx\config") | Out-Null
 Copy-Item -Force (Join-Path $root "bin\Release\Scav.ExtremeSettings.Patcher.dll") (Join-Path $stage "BepInEx\patchers")
 Copy-Item -Force (Join-Path $root "config\extreme-settings.template.json") (Join-Path $stage "BepInEx\config\Scav.ExtremeSettings.json")
+Copy-Item -Force (Join-Path $root "install-extreme-settings.cmd") (Join-Path $stage "install-extreme-settings.cmd")
 Copy-Item -Force (Join-Path $root "README.md") (Join-Path $stage "README.md")
 Copy-Item -Force (Join-Path $root "CHANGELOG.md") (Join-Path $stage "CHANGELOG.md")
 Copy-Item -Force (Join-Path $root "RELEASE_NOTES.md") (Join-Path $stage "RELEASE_NOTES.md")

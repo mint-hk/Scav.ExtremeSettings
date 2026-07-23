@@ -8,7 +8,9 @@ The expanded sliders were runtime tested, and static IL verification passes for 
 
 ## Installation
 
-Copy the following files from the archive into the game directory:
+Extract the release and run `install-extreme-settings.cmd` for automatic installation.
+
+For manual installation, copy these files into the game directory:
 
 ```text
 BepInEx/patchers/Scav.ExtremeSettings.Patcher.dll

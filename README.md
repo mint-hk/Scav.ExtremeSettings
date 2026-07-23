@@ -42,7 +42,9 @@ The expanded sliders were runtime tested in the current Demo build. Static IL ve
 
 ## Install
 
-Remove the superseded runtime file, if present:
+For an automatic install, extract the release and run `install-extreme-settings.cmd`. It detects common Steam locations (or prompts for the game folder), installs BepInEx 5 x64 if needed, preserves an existing config, and removes the superseded runtime DLL.
+
+For a manual install, remove the superseded runtime file, if present:
 
 ```text
 <Game>\BepInEx\plugins\Scav.ExtremeSettings.dll
@@ -93,4 +95,4 @@ bin\Release\Scav.ExtremeSettings.Patcher.dll
 dist\Scav.ExtremeSettings-0.2.0.zip
 ```
 
-The archive contains only the patcher DLL, default config, README, changelog, and release notes. Game and dependency assemblies are not bundled.
+The archive contains the patcher DLL, default config, installer, README, changelog, and release notes. Game and dependency assemblies are not bundled.
