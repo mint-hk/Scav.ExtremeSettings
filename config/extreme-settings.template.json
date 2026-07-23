@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "diagnostics": false,
+  "description": "Expanded limits are unions with vanilla limits; vanilla defaults remain unchanged.",
+  "settings": {
+    "baselootdensity": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Base loot density",
+      "unit": "x"
+    },
+    "lootmultiplier": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Loot multiplier",
+      "unit": "x"
+    },
+    "basetrapdensity": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Base trap density",
+      "unit": "x (10 = 1000%)"
+    },
+    "trapincrease": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Trap increase",
+      "unit": "x"
+    },
+    "timelimit": {
+      "type": "float",
+      "minimum": 1.0,
+      "maximum": 1440.0,
+      "displayName": "Time limit",
+      "unit": "m"
+    },
+    "xpgain": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 20.0,
+      "displayName": "XP gain",
+      "unit": "x"
+    },
+    "metabolismrate": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Metabolism rate",
+      "unit": "x"
+    },
+    "healingrate": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Healing rate",
+      "unit": "x"
+    },
+    "fracturepain": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Fracture pain",
+      "unit": "x"
+    },
+    "bleedrate": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Bleed rate",
+      "unit": "x"
+    },
+    "infectionspeed": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Infection speed",
+      "unit": "x"
+    },
+    "infectionchance": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Infection chance",
+      "unit": "x"
+    },
+    "fibrillationrate": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Fibrillation rate",
+      "unit": "x"
+    },
+    "moodnormalizationrate": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Mood normalization rate",
+      "unit": "x"
+    },
+    "bonuslimbarmor": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 20.0,
+      "displayName": "Bonus limb armor",
+      "unit": "x"
+    },
+    "staminaregen": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Stamina regeneration",
+      "unit": "x"
+    },
+    "attackdamage": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 20.0,
+      "displayName": "Attack damage",
+      "unit": "x"
+    },
+    "minigamehandshake": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Minigame handshake",
+      "unit": "x"
+    },
+    "sleepcyclespeed": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Sleep cycle speed",
+      "unit": "x"
+    },
+    "encumbrancecap": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 20.0,
+      "displayName": "Encumbrance cap",
+      "unit": "x"
+    },
+    "traderchance": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "displayName": "Trader chance",
+      "unit": "%"
+    },
+    "traderitemamount": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Trader item amount",
+      "unit": "x"
+    },
+    "traderrepoffset": {
+      "type": "float",
+      "minimum": -500.0,
+      "maximum": 500.0,
+      "displayName": "Trader reputation offset",
+      "unit": ""
+    },
+    "itemdecayrate": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Item decay rate",
+      "unit": "x"
+    },
+    "lockpickprecision": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 10.0,
+      "displayName": "Lockpick precision",
+      "unit": "x"
+    },
+    "layermodifierchance": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "displayName": "Layer modifier chance",
+      "unit": "%"
+    },
+    "timebetweenearthquakes": {
+      "type": "float",
+      "minimum": 0.01,
+      "maximum": 20.0,
+      "displayName": "Time between earthquakes",
+      "unit": "x"
+    },
+    "temperatureoffset": {
+      "type": "float",
+      "minimum": -200.0,
+      "maximum": 200.0,
+      "displayName": "Temperature offset",
+      "unit": "'C"
+    },
+    "oreamount": {
+      "type": "float",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "displayName": "Ore amount",
+      "unit": "x"
+    }
+  }
+}
